@@ -49,7 +49,7 @@ En esta sección se recopilan las Historias de Usuario generadas a partir de los
 <tr>
 <td class="org-left">HU5</td>
 <td class="org-left">CU1</td>
-<td class="org-left">El Servicio Públio de Empleo de una comunidad autónoma ofrece el listado de ofertas de empleo que se publican en el Boletín Oficial de la comunidad autónoma.</td>
+<td class="org-left">El Servicio Público de Empleo de una comunidad autónoma ofrece el listado de ofertas de empleo que se publican en el Boletín Oficial de la comunidad autónoma.</td>
 </tr>
 
 
