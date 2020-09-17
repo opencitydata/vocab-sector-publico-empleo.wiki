@@ -7,20 +7,20 @@
 
 * [Historias de Usuario](https://github.com/opencitydata/vocab-sector-publico-empleo/wiki/Historias-de-Usuario)
 
-#### Requisitos
-* [Preguntas de Competencia](https://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/requirements)
+<!-- #### Requisitos -->
+<!-- * [Preguntas de Competencia](https://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/requirements) -->
 
-* [Glosario](https://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/glossary)
+<!-- * [Glosario](https://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/glossary) -->
 
-***
-## Implementación
-* [Modelo Conceptual](ttps://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/OnToology/ontology/presupuesto.owl/documentation/resources/images/modeloConceptual.png)
+<!-- *** -->
+<!-- ## Implementación -->
+<!-- * [Modelo Conceptual](ttps://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/OnToology/ontology/presupuesto.owl/documentation/resources/images/modeloConceptual.png) -->
 
-* [Ontología (OWL)](https://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/ontology)
+<!-- * [Ontología (OWL)](https://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/ontology) -->
 
-***
-## Mantenimiento
-* [Gestión de Issues](https://github.com/opencitydata/vocab-sector-publico-empleo/Gestión-de-issues)
+<!-- *** -->
+<!-- ## Mantenimiento -->
+<!-- * [Gestión de Issues](https://github.com/opencitydata/vocab-sector-publico-empleo/Gestión-de-issues) -->
 
 
 
