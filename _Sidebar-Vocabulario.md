@@ -19,7 +19,7 @@
 <!-- * [Ontología (OWL)](https://github.com/opencitydata/vocab-sector-publico-empleo/tree/master/ontology) -->
 
 ## Mantenimiento
-* [Gestión de Issues](https://github.com/opencitydata/vocab-sector-publico-empleo/Gestion-de-issues)
+* [Gestión de Issues](https://github.com/opencitydata/vocab-sector-publico-empleo/wiki/Gestion-de-issues)
 
 
 
